@@ -1,0 +1,66 @@
+{
+  "total_clean_transactions": 24751,
+  "total_spend_inr": 117498828.34,
+  "labelled_fraud_count": 434,
+  "labelled_fraud_rate_pct": 1.753,
+  "flagged_count": 858,
+  "flagged_rate_pct": 3.467,
+  "confusion_matrix": {
+    "tp": 328,
+    "fp": 530,
+    "tn": 23787,
+    "fn": 106
+  },
+  "precision": 0.3823,
+  "recall": 0.7558,
+  "f1_score": 0.5077,
+  "false_positive_rate": 0.0218,
+  "total_fraud_amount_inr": 17864277.52,
+  "captured_fraud_amount_inr": 16974012.5,
+  "value_capture_rate_pct": 95.02,
+  "midnight_fraud_rate_pct": 22.68,
+  "daytime_fraud_rate_pct": 1.08,
+  "rule_breakdown": [
+    {
+      "rule_id": "r1_velocity_burst",
+      "rule_name": "Rule 1: 15-Min Velocity Burst (>=3 txns)",
+      "flagged_count": 170,
+      "true_positives": 139,
+      "false_positives": 31,
+      "precision": 0.8176,
+      "recall": 0.3203,
+      "f1_score": 0.4603
+    },
+    {
+      "rule_id": "r2_amount_outlier",
+      "rule_name": "Rule 2: Amount Outlier (Z>3 or >=40% Limit)",
+      "flagged_count": 559,
+      "true_positives": 154,
+      "false_positives": 405,
+      "precision": 0.2755,
+      "recall": 0.3548,
+      "f1_score": 0.3102
+    },
+    {
+      "rule_id": "r3_impossible_geo",
+      "rule_name": "Rule 3: Impossible Geo Travel (<=120 min)",
+      "flagged_count": 211,
+      "true_positives": 129,
+      "false_positives": 82,
+      "precision": 0.6114,
+      "recall": 0.2972,
+      "f1_score": 0.4
+    },
+    {
+      "rule_id": "r4_midnight_highrisk_mcc",
+      "rule_name": "Rule 4: Midnight High-Risk CNP (>=10k)",
+      "flagged_count": 129,
+      "true_positives": 113,
+      "false_positives": 16,
+      "precision": 0.876,
+      "recall": 0.2604,
+      "f1_score": 0.4014
+    }
+  ]
+}
+

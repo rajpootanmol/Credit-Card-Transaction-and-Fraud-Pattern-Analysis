@@ -1,0 +1,241 @@
+merchant_id,merchant_name,merchant_category,merchant_country,is_high_risk_mcc
+MERCH_0001,Dining_Merchant_001,Dining & Food,IN,0
+MERCH_0002,Utilities_Merchant_002,Utilities & Bills,IN,0
+MERCH_0003,Groceries_Merchant_003,Groceries,IN,0
+MERCH_0004,Apparel_Merchant_004,Apparel & Retail,US,0
+MERCH_0005,Travel_Merchant_005,Travel & Airlines,US,0
+MERCH_0006,Travel_Merchant_006,Travel & Airlines,IN,0
+MERCH_0007,Groceries_Merchant_007,Groceries,IN,0
+MERCH_0008,Groceries_Merchant_008,Groceries,IN,0
+MERCH_0009,Groceries_Merchant_009,Groceries,US,0
+MERCH_0010,Apparel_Merchant_010,Apparel & Retail,SG,0
+MERCH_0011,Crypto_Merchant_011,Crypto & Wire Transfer,AE,1
+MERCH_0012,Groceries_Merchant_012,Groceries,AE,0
+MERCH_0013,Electronics_Merchant_013,Electronics,AE,1
+MERCH_0014,Groceries_Merchant_014,Groceries,IN,0
+MERCH_0015,Digital_Merchant_015,Digital Goods & Gaming,IN,1
+MERCH_0016,Dining_Merchant_016,Dining & Food,IN,0
+MERCH_0017,Groceries_Merchant_017,Groceries,IN,0
+MERCH_0018,Luxury_Merchant_018,Luxury Jewelry,AE,1
+MERCH_0019,Digital_Merchant_019,Digital Goods & Gaming,IN,1
+MERCH_0020,Fuel_Merchant_020,Fuel & Transport,IN,0
+MERCH_0021,Dining_Merchant_021,Dining & Food,IN,0
+MERCH_0022,Travel_Merchant_022,Travel & Airlines,GB,0
+MERCH_0023,Dining_Merchant_023,Dining & Food,IN,0
+MERCH_0024,Dining_Merchant_024,Dining & Food,IN,0
+MERCH_0025,Fuel_Merchant_025,Fuel & Transport,IN,0
+MERCH_0026,Dining_Merchant_026,Dining & Food,IN,0
+MERCH_0027,Electronics_Merchant_027,Electronics,IN,1
+MERCH_0028,Groceries_Merchant_028,Groceries,IN,0
+MERCH_0029,Groceries_Merchant_029,Groceries,IN,0
+MERCH_0030,Travel_Merchant_030,Travel & Airlines,AE,0
+MERCH_0031,Utilities_Merchant_031,Utilities & Bills,IN,0
+MERCH_0032,Groceries_Merchant_032,Groceries,IN,0
+MERCH_0033,Fuel_Merchant_033,Fuel & Transport,AE,0
+MERCH_0034,Dining_Merchant_034,Dining & Food,IN,0
+MERCH_0035,Fuel_Merchant_035,Fuel & Transport,IN,0
+MERCH_0036,Digital_Merchant_036,Digital Goods & Gaming,IN,1
+MERCH_0037,Groceries_Merchant_037,Groceries,IN,0
+MERCH_0038,Travel_Merchant_038,Travel & Airlines,IN,0
+MERCH_0039,Utilities_Merchant_039,Utilities & Bills,IN,0
+MERCH_0040,Groceries_Merchant_040,Groceries,US,0
+MERCH_0041,Groceries_Merchant_041,Groceries,IN,0
+MERCH_0042,Utilities_Merchant_042,Utilities & Bills,IN,0
+MERCH_0043,Groceries_Merchant_043,Groceries,US,0
+MERCH_0044,Dining_Merchant_044,Dining & Food,IN,0
+MERCH_0045,Fuel_Merchant_045,Fuel & Transport,IN,0
+MERCH_0046,Groceries_Merchant_046,Groceries,IN,0
+MERCH_0047,Utilities_Merchant_047,Utilities & Bills,IN,0
+MERCH_0048,Crypto_Merchant_048,Crypto & Wire Transfer,IN,1
+MERCH_0049,Groceries_Merchant_049,Groceries,IN,0
+MERCH_0050,Utilities_Merchant_050,Utilities & Bills,IN,0
+MERCH_0051,Utilities_Merchant_051,Utilities & Bills,IN,0
+MERCH_0052,Electronics_Merchant_052,Electronics,US,1
+MERCH_0053,Dining_Merchant_053,Dining & Food,GB,0
+MERCH_0054,Crypto_Merchant_054,Crypto & Wire Transfer,IN,1
+MERCH_0055,Dining_Merchant_055,Dining & Food,IN,0
+MERCH_0056,Groceries_Merchant_056,Groceries,IN,0
+MERCH_0057,Fuel_Merchant_057,Fuel & Transport,SG,0
+MERCH_0058,Dining_Merchant_058,Dining & Food,IN,0
+MERCH_0059,Dining_Merchant_059,Dining & Food,IN,0
+MERCH_0060,Electronics_Merchant_060,Electronics,IN,1
+MERCH_0061,Groceries_Merchant_061,Groceries,IN,0
+MERCH_0062,Apparel_Merchant_062,Apparel & Retail,IN,0
+MERCH_0063,Groceries_Merchant_063,Groceries,IN,0
+MERCH_0064,Fuel_Merchant_064,Fuel & Transport,IN,0
+MERCH_0065,Dining_Merchant_065,Dining & Food,IN,0
+MERCH_0066,Fuel_Merchant_066,Fuel & Transport,IN,0
+MERCH_0067,Apparel_Merchant_067,Apparel & Retail,IN,0
+MERCH_0068,Fuel_Merchant_068,Fuel & Transport,IN,0
+MERCH_0069,Crypto_Merchant_069,Crypto & Wire Transfer,IN,1
+MERCH_0070,Groceries_Merchant_070,Groceries,IN,0
+MERCH_0071,Groceries_Merchant_071,Groceries,IN,0
+MERCH_0072,Groceries_Merchant_072,Groceries,IN,0
+MERCH_0073,Utilities_Merchant_073,Utilities & Bills,IN,0
+MERCH_0074,Travel_Merchant_074,Travel & Airlines,IN,0
+MERCH_0075,Digital_Merchant_075,Digital Goods & Gaming,IN,1
+MERCH_0076,Travel_Merchant_076,Travel & Airlines,IN,0
+MERCH_0077,Fuel_Merchant_077,Fuel & Transport,IN,0
+MERCH_0078,Dining_Merchant_078,Dining & Food,IN,0
+MERCH_0079,Dining_Merchant_079,Dining & Food,IN,0
+MERCH_0080,Groceries_Merchant_080,Groceries,SG,0
+MERCH_0081,Apparel_Merchant_081,Apparel & Retail,IN,0
+MERCH_0082,Fuel_Merchant_082,Fuel & Transport,IN,0
+MERCH_0083,Electronics_Merchant_083,Electronics,IN,1
+MERCH_0084,Utilities_Merchant_084,Utilities & Bills,IN,0
+MERCH_0085,Fuel_Merchant_085,Fuel & Transport,IN,0
+MERCH_0086,Luxury_Merchant_086,Luxury Jewelry,IN,1
+MERCH_0087,Dining_Merchant_087,Dining & Food,IN,0
+MERCH_0088,Dining_Merchant_088,Dining & Food,GB,0
+MERCH_0089,Apparel_Merchant_089,Apparel & Retail,IN,0
+MERCH_0090,Dining_Merchant_090,Dining & Food,IN,0
+MERCH_0091,Groceries_Merchant_091,Groceries,IN,0
+MERCH_0092,Travel_Merchant_092,Travel & Airlines,IN,0
+MERCH_0093,Groceries_Merchant_093,Groceries,IN,0
+MERCH_0094,Apparel_Merchant_094,Apparel & Retail,IN,0
+MERCH_0095,Utilities_Merchant_095,Utilities & Bills,IN,0
+MERCH_0096,Electronics_Merchant_096,Electronics,IN,1
+MERCH_0097,Groceries_Merchant_097,Groceries,IN,0
+MERCH_0098,Groceries_Merchant_098,Groceries,IN,0
+MERCH_0099,Travel_Merchant_099,Travel & Airlines,IN,0
+MERCH_0100,Dining_Merchant_100,Dining & Food,GB,0
+MERCH_0101,Dining_Merchant_101,Dining & Food,IN,0
+MERCH_0102,Utilities_Merchant_102,Utilities & Bills,IN,0
+MERCH_0103,Groceries_Merchant_103,Groceries,IN,0
+MERCH_0104,Dining_Merchant_104,Dining & Food,IN,0
+MERCH_0105,Groceries_Merchant_105,Groceries,US,0
+MERCH_0106,Groceries_Merchant_106,Groceries,IN,0
+MERCH_0107,Dining_Merchant_107,Dining & Food,IN,0
+MERCH_0108,Fuel_Merchant_108,Fuel & Transport,IN,0
+MERCH_0109,Dining_Merchant_109,Dining & Food,IN,0
+MERCH_0110,Groceries_Merchant_110,Groceries,IN,0
+MERCH_0111,Dining_Merchant_111,Dining & Food,IN,0
+MERCH_0112,Utilities_Merchant_112,Utilities & Bills,IN,0
+MERCH_0113,Dining_Merchant_113,Dining & Food,IN,0
+MERCH_0114,Dining_Merchant_114,Dining & Food,IN,0
+MERCH_0115,Dining_Merchant_115,Dining & Food,IN,0
+MERCH_0116,Digital_Merchant_116,Digital Goods & Gaming,IN,1
+MERCH_0117,Travel_Merchant_117,Travel & Airlines,IN,0
+MERCH_0118,Fuel_Merchant_118,Fuel & Transport,IN,0
+MERCH_0119,Dining_Merchant_119,Dining & Food,IN,0
+MERCH_0120,Electronics_Merchant_120,Electronics,IN,1
+MERCH_0121,Apparel_Merchant_121,Apparel & Retail,IN,0
+MERCH_0122,Groceries_Merchant_122,Groceries,US,0
+MERCH_0123,Groceries_Merchant_123,Groceries,IN,0
+MERCH_0124,Digital_Merchant_124,Digital Goods & Gaming,GB,1
+MERCH_0125,Utilities_Merchant_125,Utilities & Bills,IN,0
+MERCH_0126,Electronics_Merchant_126,Electronics,IN,1
+MERCH_0127,Dining_Merchant_127,Dining & Food,IN,0
+MERCH_0128,Digital_Merchant_128,Digital Goods & Gaming,AE,1
+MERCH_0129,Apparel_Merchant_129,Apparel & Retail,IN,0
+MERCH_0130,Dining_Merchant_130,Dining & Food,IN,0
+MERCH_0131,Electronics_Merchant_131,Electronics,IN,1
+MERCH_0132,Groceries_Merchant_132,Groceries,IN,0
+MERCH_0133,Dining_Merchant_133,Dining & Food,US,0
+MERCH_0134,Groceries_Merchant_134,Groceries,US,0
+MERCH_0135,Groceries_Merchant_135,Groceries,IN,0
+MERCH_0136,Dining_Merchant_136,Dining & Food,IN,0
+MERCH_0137,Utilities_Merchant_137,Utilities & Bills,IN,0
+MERCH_0138,Groceries_Merchant_138,Groceries,IN,0
+MERCH_0139,Groceries_Merchant_139,Groceries,IN,0
+MERCH_0140,Apparel_Merchant_140,Apparel & Retail,IN,0
+MERCH_0141,Travel_Merchant_141,Travel & Airlines,IN,0
+MERCH_0142,Dining_Merchant_142,Dining & Food,IN,0
+MERCH_0143,Electronics_Merchant_143,Electronics,IN,1
+MERCH_0144,Dining_Merchant_144,Dining & Food,GB,0
+MERCH_0145,Fuel_Merchant_145,Fuel & Transport,AE,0
+MERCH_0146,Apparel_Merchant_146,Apparel & Retail,SG,0
+MERCH_0147,Digital_Merchant_147,Digital Goods & Gaming,GB,1
+MERCH_0148,Groceries_Merchant_148,Groceries,US,0
+MERCH_0149,Travel_Merchant_149,Travel & Airlines,IN,0
+MERCH_0150,Fuel_Merchant_150,Fuel & Transport,GB,0
+MERCH_0151,Groceries_Merchant_151,Groceries,IN,0
+MERCH_0152,Dining_Merchant_152,Dining & Food,IN,0
+MERCH_0153,Apparel_Merchant_153,Apparel & Retail,IN,0
+MERCH_0154,Apparel_Merchant_154,Apparel & Retail,US,0
+MERCH_0155,Fuel_Merchant_155,Fuel & Transport,IN,0
+MERCH_0156,Groceries_Merchant_156,Groceries,US,0
+MERCH_0157,Crypto_Merchant_157,Crypto & Wire Transfer,IN,1
+MERCH_0158,Apparel_Merchant_158,Apparel & Retail,IN,0
+MERCH_0159,Dining_Merchant_159,Dining & Food,IN,0
+MERCH_0160,Dining_Merchant_160,Dining & Food,IN,0
+MERCH_0161,Fuel_Merchant_161,Fuel & Transport,IN,0
+MERCH_0162,Electronics_Merchant_162,Electronics,IN,1
+MERCH_0163,Utilities_Merchant_163,Utilities & Bills,IN,0
+MERCH_0164,Electronics_Merchant_164,Electronics,IN,1
+MERCH_0165,Dining_Merchant_165,Dining & Food,IN,0
+MERCH_0166,Dining_Merchant_166,Dining & Food,SG,0
+MERCH_0167,Dining_Merchant_167,Dining & Food,IN,0
+MERCH_0168,Apparel_Merchant_168,Apparel & Retail,IN,0
+MERCH_0169,Dining_Merchant_169,Dining & Food,IN,0
+MERCH_0170,Groceries_Merchant_170,Groceries,IN,0
+MERCH_0171,Electronics_Merchant_171,Electronics,AE,1
+MERCH_0172,Electronics_Merchant_172,Electronics,IN,1
+MERCH_0173,Fuel_Merchant_173,Fuel & Transport,IN,0
+MERCH_0174,Crypto_Merchant_174,Crypto & Wire Transfer,IN,1
+MERCH_0175,Dining_Merchant_175,Dining & Food,IN,0
+MERCH_0176,Travel_Merchant_176,Travel & Airlines,AE,0
+MERCH_0177,Travel_Merchant_177,Travel & Airlines,IN,0
+MERCH_0178,Fuel_Merchant_178,Fuel & Transport,IN,0
+MERCH_0179,Fuel_Merchant_179,Fuel & Transport,SG,0
+MERCH_0180,Dining_Merchant_180,Dining & Food,IN,0
+MERCH_0181,Fuel_Merchant_181,Fuel & Transport,IN,0
+MERCH_0182,Dining_Merchant_182,Dining & Food,IN,0
+MERCH_0183,Electronics_Merchant_183,Electronics,IN,1
+MERCH_0184,Dining_Merchant_184,Dining & Food,IN,0
+MERCH_0185,Utilities_Merchant_185,Utilities & Bills,IN,0
+MERCH_0186,Electronics_Merchant_186,Electronics,IN,1
+MERCH_0187,Crypto_Merchant_187,Crypto & Wire Transfer,IN,1
+MERCH_0188,Fuel_Merchant_188,Fuel & Transport,IN,0
+MERCH_0189,Fuel_Merchant_189,Fuel & Transport,AE,0
+MERCH_0190,Fuel_Merchant_190,Fuel & Transport,IN,0
+MERCH_0191,Apparel_Merchant_191,Apparel & Retail,AE,0
+MERCH_0192,Apparel_Merchant_192,Apparel & Retail,IN,0
+MERCH_0193,Groceries_Merchant_193,Groceries,AE,0
+MERCH_0194,Fuel_Merchant_194,Fuel & Transport,IN,0
+MERCH_0195,Crypto_Merchant_195,Crypto & Wire Transfer,IN,1
+MERCH_0196,Groceries_Merchant_196,Groceries,IN,0
+MERCH_0197,Fuel_Merchant_197,Fuel & Transport,IN,0
+MERCH_0198,Utilities_Merchant_198,Utilities & Bills,IN,0
+MERCH_0199,Travel_Merchant_199,Travel & Airlines,IN,0
+MERCH_0200,Utilities_Merchant_200,Utilities & Bills,US,0
+MERCH_0201,Groceries_Merchant_201,Groceries,IN,0
+MERCH_0202,Groceries_Merchant_202,Groceries,IN,0
+MERCH_0203,Groceries_Merchant_203,Groceries,IN,0
+MERCH_0204,Crypto_Merchant_204,Crypto & Wire Transfer,IN,1
+MERCH_0205,Apparel_Merchant_205,Apparel & Retail,IN,0
+MERCH_0206,Groceries_Merchant_206,Groceries,IN,0
+MERCH_0207,Dining_Merchant_207,Dining & Food,SG,0
+MERCH_0208,Dining_Merchant_208,Dining & Food,IN,0
+MERCH_0209,Dining_Merchant_209,Dining & Food,IN,0
+MERCH_0210,Electronics_Merchant_210,Electronics,IN,1
+MERCH_0211,Fuel_Merchant_211,Fuel & Transport,IN,0
+MERCH_0212,Apparel_Merchant_212,Apparel & Retail,US,0
+MERCH_0213,Groceries_Merchant_213,Groceries,IN,0
+MERCH_0214,Groceries_Merchant_214,Groceries,IN,0
+MERCH_0215,Dining_Merchant_215,Dining & Food,IN,0
+MERCH_0216,Dining_Merchant_216,Dining & Food,IN,0
+MERCH_0217,Groceries_Merchant_217,Groceries,AE,0
+MERCH_0218,Utilities_Merchant_218,Utilities & Bills,IN,0
+MERCH_0219,Dining_Merchant_219,Dining & Food,IN,0
+MERCH_0220,Electronics_Merchant_220,Electronics,IN,1
+MERCH_0221,Dining_Merchant_221,Dining & Food,AE,0
+MERCH_0222,Electronics_Merchant_222,Electronics,US,1
+MERCH_0223,Fuel_Merchant_223,Fuel & Transport,IN,0
+MERCH_0224,Apparel_Merchant_224,Apparel & Retail,IN,0
+MERCH_0225,Apparel_Merchant_225,Apparel & Retail,IN,0
+MERCH_0226,Fuel_Merchant_226,Fuel & Transport,IN,0
+MERCH_0227,Dining_Merchant_227,Dining & Food,IN,0
+MERCH_0228,Apparel_Merchant_228,Apparel & Retail,IN,0
+MERCH_0229,Dining_Merchant_229,Dining & Food,IN,0
+MERCH_0230,Dining_Merchant_230,Dining & Food,IN,0
+MERCH_0231,Fuel_Merchant_231,Fuel & Transport,IN,0
+MERCH_0232,Apparel_Merchant_232,Apparel & Retail,IN,0
+MERCH_0233,Utilities_Merchant_233,Utilities & Bills,US,0
+MERCH_0234,Fuel_Merchant_234,Fuel & Transport,IN,0
+MERCH_0235,Crypto_Merchant_235,Crypto & Wire Transfer,AE,1
+MERCH_0236,Dining_Merchant_236,Dining & Food,IN,0
+MERCH_0237,Luxury_Merchant_237,Luxury Jewelry,IN,1
+MERCH_0238,Groceries_Merchant_238,Groceries,IN,0
+MERCH_0239,Travel_Merchant_239,Travel & Airlines,IN,0
+MERCH_0240,Fuel_Merchant_240,Fuel & Transport,IN,0

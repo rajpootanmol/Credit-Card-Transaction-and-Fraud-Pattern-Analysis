@@ -1,0 +1,97 @@
+-- ============================================================================
+-- Project 7: Credit Card Transaction and Fraud Pattern Analysis
+-- Power BI DAX Measures Library
+-- ============================================================================
+
+Total Transactions = 
+COUNT(fact_transactions_clean[transaction_id])
+
+Total Spend (INR) = 
+SUM(fact_transactions_clean[amount_inr])
+
+Labelled Fraud Count = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_fraud_label] = 1
+)
+
+Labelled Fraud Rate (%) = 
+DIVIDE([Labelled Fraud Count], [Total Transactions], 0)
+
+Flagged Transactions = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_flagged_any] = 1
+)
+
+Flagged Alert Rate (%) = 
+DIVIDE([Flagged Transactions], [Total Transactions], 0)
+
+True Positives (TP) = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_fraud_label] = 1,
+    fact_transactions_clean[is_flagged_any] = 1
+)
+
+False Positives (FP) = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_fraud_label] = 0,
+    fact_transactions_clean[is_flagged_any] = 1
+)
+
+False Negatives (FN) = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_fraud_label] = 1,
+    fact_transactions_clean[is_flagged_any] = 0
+)
+
+True Negatives (TN) = 
+CALCULATE(
+    COUNT(fact_transactions_clean[transaction_id]),
+    fact_transactions_clean[is_fraud_label] = 0,
+    fact_transactions_clean[is_flagged_any] = 0
+)
+
+Precision (%) = 
+DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Positives (FP)], 0)
+
+Recall (%) = 
+DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Negatives (FN)], 0)
+
+F1 Score (%) = 
+VAR _p = [Precision (%)]
+VAR _r = [Recall (%)]
+RETURN DIVIDE(2 * _p * _r, _p + _r, 0)
+
+Total Fraud Exposure (INR) = 
+CALCULATE(
+    SUM(fact_transactions_clean[amount_inr]),
+    fact_transactions_clean[is_fraud_label] = 1
+)
+
+Fraud Amount Captured (INR) = 
+CALCULATE(
+    SUM(fact_transactions_clean[amount_inr]),
+    fact_transactions_clean[is_fraud_label] = 1,
+    fact_transactions_clean[is_flagged_any] = 1
+)
+
+Fraud Value Capture Rate (%) = 
+DIVIDE([Fraud Amount Captured (INR)], [Total Fraud Exposure (INR)], 0)
+
+Midnight Fraud Rate (%) = 
+DIVIDE(
+    CALCULATE(
+        COUNT(fact_transactions_clean[transaction_id]),
+        fact_transactions_clean[is_fraud_label] = 1,
+        fact_transactions_clean[is_midnight_window] = 1
+    ),
+    CALCULATE(
+        COUNT(fact_transactions_clean[transaction_id]),
+        fact_transactions_clean[is_midnight_window] = 1
+    ),
+    0
+)
